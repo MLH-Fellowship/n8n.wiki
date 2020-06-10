@@ -1,6 +1,10 @@
 Questions for Jan/Ricardo:
 - Per the [CLI tool docs](https://github.com/n8n-io/n8n/tree/master/packages/node-dev), why do we install `n8n-node-dev` globally if it is already inside the n8n official repo?
+    - Global modules add the command to your `PATH` to make it easy to access.
+    - Typically we don't want to bundle developer tools in our package, as the end user doesn't need them.
+    - `electron` does this as well
 - May we just open an issue in the n8n official repo if we found a bug we'd like to work on ourselves?
+    - Yes, always and forever
 - The method `getNodeParameter()` takes as a second parameter `itemIndex`. The repo shows it being used inside of loops with `i` and outside of loops with `0`. How exactly do we use this second parameter?
 - When do we use `prepareOutputData()` vs `returnJsonArray()` at the end of a node?
 - Any pointers for enforcing the code style in `.editorconfig`? The VSCode extension enforces some of them, but for example it does not convert double quotes into single quotes.
