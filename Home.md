@@ -59,6 +59,11 @@ The [CLI tool](https://github.com/n8n-io/n8n/tree/master/packages/node-dev) will
 5. Add the path to the new node (and credentials if applicable) to `packages/nodes-base/credentials/package.json`, `dist/nodes/MyNewIntegration/MyNewIntegration.node.js`.
 6. Add an 60×60 PNG icon for the new node. **Where exactly?**
 
+### Troubleshooting
+
+- `n8n-node-dev new` fails with mintty (Git Bash) on Windows. Use another terminal, like the one built into VSCode.
+- `n8n-node-dev build` fails with mintty (Git Bash) on Windows. You can fix this by changing the path to the TypeScript used by theb CLI utility, [reverting this line](https://github.com/n8n-io/n8n/pull/293/files). Workaround only!
+
 ### 3. Add functionality to the node
 
 Best practices: 
@@ -88,12 +93,18 @@ This will transpile your node's TypeScript code into JavaScript on every change 
 > When developing n8n must get restarted and the browser reloaded every time parameters of a node change (like new ones added, removed or changed). Only then will the new data be loaded and the node displayed correctly. If only the code of the node changes (the execute method) than it is not needed as each workflow automatically starts a new process and so will always load the latest code. 
 — [Source](https://github.com/n8n-io/n8n/blob/master/CONTRIBUTING.md#create-a-new-node-to-contribute-to-n8n)
 
+### Troubleshooting
+
+- If you are running a Webhook node, you might get `Webhook cannot work on localhost.` In this case, start the node with `./packages/cli/bin/n8n start --tunnel` See [this community answer](https://community.n8n.io/t/npm-run-start-tunnel-not-working-locally-for-github-trigger/1246).
+- When starting and stopping localhost, you might hit an error preventing you from ctrl+c'ing the process. In that case, you can kill the process manually by doing `netstat -ano | findstr "PID :8080"`, take note of the number and `
+tskill [number-goes-here]`
+
 ## Submit your node
 
 1. Check if everything builds in production mode: `npm run build`
-1. Check your code against the [checklist](https://github.com/n8n-io/n8n/blob/master/CONTRIBUTING.md#checklist-before-submitting-a-new-node).
-2. Create your own tests **details?**
-3. Run all tests with `npm run test`
-4. Extend the docs at `/docs`. You can [use docsify](https://github.com/n8n-io/n8n/blob/master/CONTRIBUTING.md#extend-documentation) to serve them.
-5. Push your branch in our fork with `git push origin my-new-integration`
-6. Open a pull request against `n8n/master` using this template. Put `[WIP]` (i.e. work in progress) in the title and in the description mention you're with MLH and explain your creation or fix. See [example](https://github.com/n8n-io/n8n/pull/643).
+2. Check your code against the [checklist](https://github.com/n8n-io/n8n/blob/master/CONTRIBUTING.md#checklist-before-submitting-a-new-node).
+3. Create your own tests **details?**
+4. Run all tests with `npm run test`
+5. Extend the docs at `/docs`. You can [use docsify](https://github.com/n8n-io/n8n/blob/master/CONTRIBUTING.md#extend-documentation) to serve them.
+6. Push your branch to our fork: `git push origin my-new-integration`
+7. Open a pull request against `n8n/master`. Prefix the title with `[WIP]` and in the description mention you're with MLH and explain your creation or fix. See [example](https://github.com/n8n-io/n8n/pull/643).
