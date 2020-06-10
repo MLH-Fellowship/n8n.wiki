@@ -4,4 +4,5 @@ Questions for Jan/Ricardo:
 - The method `getNodeParameter()` takes as a second parameter `itemIndex`. The repo shows it being used inside of loops with `i` and outside of loops with `0`. How exactly do we use this second parameter?
 - When do we use `prepareOutputData()` vs `returnJsonArray()` at the end of a node?
 - Any pointers for enforcing the code style in `.editorconfig`? The VSCode extension enforces some of them, but for example it does not convert double quotes into single quotes.
+    - Maybe try [this extension](https://marketplace.visualstudio.com/items?itemName=EditorConfig.EditorConfig)
 - It would be great if we could get a list of regular and trigger nodes that needs to be added by the maintainers?
