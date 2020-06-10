@@ -4,5 +4,5 @@
 - [CLI tool documentation](https://github.com/n8n-io/n8n/tree/master/packages/node-dev)
 - [Contributing Guidelines](https://github.com/n8n-io/n8n/blob/master/CONTRIBUTING.md)
 - [Community Forum](https://community.n8n.io)
-- Maintainers in Discord: Jan Obserhauser (Jan from n8n.io) and Ricardo Espinoza (Ricardoe105)
+- Maintainers in Discord: Jan Oberhauser (Jan from n8n.io) and Ricardo Espinoza (Ricardoe105)
 - [Ian's Guidelines on Getting Help](https://github.com/MLH-Fellowship/how-to-get-help/blob/master/README.md)
