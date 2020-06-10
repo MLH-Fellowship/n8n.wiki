@@ -68,8 +68,10 @@ The [CLI tool](https://github.com/n8n-io/n8n/tree/master/packages/node-dev) will
 
 Best practices: 
 - Use `localhost:8080` (**When do we use the default `localhost:5678`?**)
-- [How to use all Node properties](https://github.com/n8n-io/n8n/tree/master/packages/node-dev#node-type)
+- For a description of all node properties, see [here](https://github.com/n8n-io/n8n/tree/master/packages/node-dev#node-type)
 - **How to autoformat our code based on `.editorconfig` in VSCode?**
+- `getNodeParameter()` takes two mandatory arguments, `parameterName` and `itemIndex`. **How exactly do we use the second argument?**
+- **When to use `this.helpers.returnJsonArray(returnData)` vs. `this.prepareOutputData(items)`**
 
 ### 4. Run the node
 
@@ -96,8 +98,7 @@ This will transpile your node's TypeScript code into JavaScript on every change 
 ### Troubleshooting
 
 - If you are running a Webhook node, you might get `Webhook cannot work on localhost.` In this case, start the node with `./packages/cli/bin/n8n start --tunnel` See [this community answer](https://community.n8n.io/t/npm-run-start-tunnel-not-working-locally-for-github-trigger/1246).
-- When starting and stopping localhost, you might hit an error preventing you from ctrl+c'ing the process. In that case, you can kill the process manually by doing `netstat -ano | findstr "PID :8080"`, take note of the number and `
-tskill [number-goes-here]`
+- When starting and stopping localhost, you might hit an error preventing you from ctrl+c'ing the process. In that case, in Windows you can kill the process manually by doing `netstat -ano | findstr "PID :8080"`, take note of the number and `tskill [number]`.
 
 ## Submit your node
 
