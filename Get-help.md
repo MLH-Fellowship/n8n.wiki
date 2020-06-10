@@ -6,3 +6,4 @@
 - [Community Forum](https://community.n8n.io)
 - Maintainers in Discord: Jan Oberhauser (Jan from n8n.io) and Ricardo Espinoza (Ricardoe105)
 - [Ian's Guidelines on Getting Help](https://github.com/MLH-Fellowship/how-to-get-help/blob/master/README.md)
+- [Fellows Guide for OS Contributions](https://docs.google.com/document/d/1jnpAgKQtgRwxqCXEIxS2B0OiQLdyCueyoptoD75PsB8/edit)
