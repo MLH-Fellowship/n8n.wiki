@@ -1,6 +1,6 @@
 # Welcome to the n8n wiki!
 
-## Setup
+## Set up n8n locally
 
 ### 1. Install build tools
 
@@ -33,7 +33,7 @@ lerna bootstrap --hoist
 npm run build
 ```
 
-## Develop
+## Develop a new node
 
 ### 1. Create a feature branch
 
@@ -86,4 +86,14 @@ npm run dev
 This will transpile your node's TypeScript code into JavaScript on every change you make. The transpiled files will end up at `~/.n8n/custom/`. However, this will only hot-reload the `execute()` in the node, not the parameters.
 
 > When developing n8n must get restarted and the browser reloaded every time parameters of a node change (like new ones added, removed or changed). Only then will the new data be loaded and the node displayed correctly. If only the code of the node changes (the execute method) than it is not needed as each workflow automatically starts a new process and so will always load the latest code. 
-—[Source](https://github.com/n8n-io/n8n/blob/master/CONTRIBUTING.md#create-a-new-node-to-contribute-to-n8n)
+— [Source](https://github.com/n8n-io/n8n/blob/master/CONTRIBUTING.md#create-a-new-node-to-contribute-to-n8n)
+
+## Submit your node
+
+1. Check if everything builds in production mode: `npm run build`
+1. Check your code against the [checklist](https://github.com/n8n-io/n8n/blob/master/CONTRIBUTING.md#checklist-before-submitting-a-new-node).
+2. Create your own tests **details?**
+3. Run all tests with `npm run test`
+4. Extend the docs at `/docs`. You can [use docsify](https://github.com/n8n-io/n8n/blob/master/CONTRIBUTING.md#extend-documentation) to serve them.
+5. Push your branch in our fork with `git push origin my-new-integration`
+6. Open a pull request against `n8n/master` using this template. Put `[WIP]` (i.e. work in progress) in the title and in the description mention you're with MLH and explain your creation or fix. See [example](https://github.com/n8n-io/n8n/pull/643).
