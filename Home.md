@@ -8,3 +8,6 @@ This wiki is meant to help you
 3. submit your code.
 
 If you learn something useful, please add it so everyone can benefit!
+
+Pulls:
+1. [June 9, 2020](https://github.com/n8n-io/n8n/pull/643)
