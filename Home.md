@@ -110,12 +110,3 @@ This will transpile your node's TypeScript code into JavaScript on every change 
 6. Push your branch to our fork: `git push origin my-new-integration`
 7. Open a pull request against `n8n/master`. Prefix the title with `[WIP]` and in the description mention you're with MLH and explain your creation or fix. See [example](https://github.com/n8n-io/n8n/pull/643).
 8. Sign the Contributor License Agreement.
-
-## Get help
-
-- [Main documentation](https://docs.n8n.io)
-- [CLI tool documentation](https://github.com/n8n-io/n8n/tree/master/packages/node-dev)
-- [Contributing Guidelines](https://github.com/n8n-io/n8n/blob/master/CONTRIBUTING.md)
-- [Community Forum](https://community.n8n.io)
-- Maintainers in Discord: Jan Oberhoser (Jan Obserhauser from n8n.io) and Ricardo Espinoza (Ricardoe105)
-- [Ian's Guidelines on Getting Help](https://github.com/MLH-Fellowship/how-to-get-help/blob/master/README.md)
