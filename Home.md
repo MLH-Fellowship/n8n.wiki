@@ -100,7 +100,7 @@ This will transpile your node's TypeScript code into JavaScript on every change 
 - If you are running a Webhook node, you might get `Webhook cannot work on localhost.` In this case, start the node with `./packages/cli/bin/n8n start --tunnel` See [this community answer](https://community.n8n.io/t/npm-run-start-tunnel-not-working-locally-for-github-trigger/1246).
 - When starting and stopping localhost, you might hit an error preventing you from ctrl+c'ing the process. In that case, in Windows you can kill the process manually by doing `netstat -ano | findstr "PID :8080"`, take note of the number and `tskill [number]`.
 
-## Submit your node
+## Submit your code
 
 1. Check if everything builds in production mode: `npm run build`
 2. Check your code against the [checklist](https://github.com/n8n-io/n8n/blob/master/CONTRIBUTING.md#checklist-before-submitting-a-new-node).
@@ -109,3 +109,13 @@ This will transpile your node's TypeScript code into JavaScript on every change 
 5. Extend the docs at `/docs`. You can [use docsify](https://github.com/n8n-io/n8n/blob/master/CONTRIBUTING.md#extend-documentation) to serve them.
 6. Push your branch to our fork: `git push origin my-new-integration`
 7. Open a pull request against `n8n/master`. Prefix the title with `[WIP]` and in the description mention you're with MLH and explain your creation or fix. See [example](https://github.com/n8n-io/n8n/pull/643).
+8. Sign the Contributor License Agreement.
+
+## Get help
+
+- [Main documentation](https://docs.n8n.io)
+- [CLI tool documentation](https://github.com/n8n-io/n8n/tree/master/packages/node-dev)
+- [Contributing Guidelines](https://github.com/n8n-io/n8n/blob/master/CONTRIBUTING.md)
+- [Community Forum](https://community.n8n.io)
+- Maintainers in Discord: Jan Oberhoser (Jan Obserhauser from n8n.io) and Ricardo Espinoza (Ricardoe105)
+- [Ian's Guidelines on Getting Help](https://github.com/MLH-Fellowship/how-to-get-help/blob/master/README.md)
