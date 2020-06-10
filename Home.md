@@ -38,7 +38,7 @@ npm run build
 ### 1. Create a feature branch
 
 ```
-git checkout -b my-new-node
+git checkout -b my-new-integration
 ```
 
 ### 2. Make a new node
@@ -51,8 +51,38 @@ n8n-node-dev new
 The [CLI tool](https://github.com/n8n-io/n8n/tree/master/packages/node-dev) will ask if you 
 1. whether you are making a node or credentials, 
 2. if a node, whether you are making:
-- an execution node, called when the workflow is executed,
-- a trigger node, called when the workflow is activated, or
-- a webhook node, called when the webhook is called, and
+- a **regular node**, called when the workflow is executed,
+- a **trigger node**, called when the workflow is activated, or
+- a **webhook node**, called when the webhook is called, and
 3. the name and description of the node, or the name of the credentials.
+4. If the node needs credentials, run the CLI again in `/packages/nodes-base/credentials/` and create them.
+5. Add the path to the new node (and credentials if applicable) to `packages/nodes-base/credentials/package.json`, `dist/nodes/MyNewIntegration/MyNewIntegration.node.js`.
+6. Add an 60×60 PNG icon for the new node **where exactly?**.
 
+### 3. Add functionality to the node
+
+Try to emulate the code in similar nodes. **best practices?**
+
+### 4. Run the node
+
+You can choose to develop by:
+1. running and stopping the node whenever you make a change: `npm run start` or 
+2. running the node in development mode.
+
+To run the node in development mode:
+
+```
+# bash1
+cd packages/nodes-base/nodes/MyNewIntegration
+n8n-node-dev build --watch
+
+# bash 2 - at project root dir
+npm run dev
+```
+
+This will transpile your node's TypeScript code into JavaScript on every change you make. The transpilied files will end up at `~/.n8n/custom/`.
+
+Mind you:
+
+> When developing n8n must get restarted and the browser reloaded every time parameters of a node change (like new ones added, removed or changed). Only then will the new data be loaded and the node displayed correctly. If only the code of the node changes (the execute method) than it is not needed as each workflow automatically starts a new process and so will always load the latest code. 
+—[Source](https://github.com/n8n-io/n8n/blob/master/CONTRIBUTING.md#create-a-new-node-to-contribute-to-n8n)
