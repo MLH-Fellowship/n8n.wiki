@@ -3,15 +3,15 @@
 * Gmail
 * Facebook Lead Ads, Facebook Pages
 * Google Forms, Contacts, Docs, Tasks
-* ClickFunnels
-* Gravity Forms
-* YouTube
+* ~~ClickFunnels~~ → currently in beta
+* ~~Gravity Forms~~ → webhooks cannot be created by API
+* ~~YouTube~~ → work in progress
 * Instagram
 * Pinterest
 * Microsoft Outlook, Office 365
-* Infusionsoft by Keap
+* ~~Infusionsoft by Keap~~ → already exists
 * Squarespace
-* Evernote
+* ~~Evernote~~ → Ricardo is finishing auth
 * Wufoo
 * Quickbooks Online
 * ConvertKit
