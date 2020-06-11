@@ -9,5 +9,14 @@ This wiki is meant to help you:
 
 If you learn something useful, please add it so everyone can benefit!
 
-PRs merged so far:
-1. [June 9, 2020](https://github.com/n8n-io/n8n/pull/643)
+**Maintainers**:
+- Main: [Jan Oberhauser](https://github.com/janober)
+- Integrations: [Ricardo Espinoza](https://github.com/RicardoE105)
+- Documentation: [Tanay Pant](https://github.com/tanay1337)
+
+**PRs merged**:
+- [June 9, 2020](https://github.com/n8n-io/n8n/pull/643)
+
+**PRs in review**:
+- Messagebird node
+- Spotify node
