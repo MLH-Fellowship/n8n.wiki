@@ -22,5 +22,6 @@ Quick links:
 - [June 9, 2020](https://github.com/n8n-io/n8n/pull/643)
 
 **PRs in review**:
-- Messagebird node
-- Spotify node
+- Messagebird node (fork)
+- Spotify node (fork)
+- CLI tool build command fix (upstream)
