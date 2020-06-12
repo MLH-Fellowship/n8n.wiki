@@ -16,6 +16,7 @@ If you learn something useful, please add it so everyone can benefit!
 
 :octocat: **PRs merged**:
 - [June 9, 2020](https://github.com/n8n-io/n8n/pull/643)
+- [June 12, 2020](https://github.com/n8n-io/n8n/pull/661)
 <br><br>
 
 :cherries: **Quick links**:
