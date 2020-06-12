@@ -22,6 +22,7 @@ If you learn something useful, please add it so everyone can benefit!
 
 :cherries: **Quick links**:
 - [Project board](https://github.com/MLH-Fellowship/0.2.x-meta/projects/4)
-- [Issues in official n8n repo](https://github.com/n8n-io/n8n/issues)
-- [Issues in forked n8n repo](https://github.com/MLH-Fellowship/n8n/issues)
-- [Docs repo](https://github.com/n8n-io/n8n-docs)
+- [Forked main repo](https://github.com/MLH-Fellowship/n8n/)
+- [Forked docs repo](https://github.com/MLH-Fellowship/n8n-docs)
+- [Issues in main repo](https://github.com/n8n-io/n8n/issues)
+- [Issues in forked main repo](https://github.com/MLH-Fellowship/n8n/issues)
