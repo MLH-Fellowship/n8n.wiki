@@ -16,6 +16,6 @@
 
 ### Testing questions
 - [Point 4](https://github.com/n8n-io/n8n/blob/master/CONTRIBUTING.md#development-cycle) of the Contributing Guidelines mentions creating tests for the nodes that we make. Do you have any pointers for how to test a node? Currently the relevant `test` directory has a placeholder only: `packages/nodes-base/test/placeholder.test.ts`
-    - No need for tests for now according to maintainers, more likely in the future. Jan's answer: "Another thing is to create a proper testing framework for nodes and n8n in gerneral."
+    - No need for tests for now according to maintainers, more likely in the future. Jan's answer: "Another thing is to create a proper testing framework for nodes and n8n in general."
 - Any pointers for enforcing the code style in `.editorconfig`? The VSCode extension enforces some of them, but for example it does not convert double quotes into single quotes.
     - Run tslint in `packages/nodes-base/nodes`
