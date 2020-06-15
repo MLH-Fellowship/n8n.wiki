@@ -3,7 +3,7 @@
 * Gmail
 * Facebook Lead Ads, Facebook Pages
 * Google Forms, Contacts, Docs
-* Google Tasks[WIP]
+* ~~Google Tasks~~ → work in progress
 * ~~ClickFunnels~~ → currently in beta
 * ~~Gravity Forms~~ → webhooks cannot be created by API
 * ~~YouTube~~ → work in progress
