@@ -2,7 +2,8 @@
 ## There are probably the most useful to integrate!
 * Gmail
 * Facebook Lead Ads, Facebook Pages
-* Google Forms, Contacts, Docs, Tasks
+* Google Forms, Contacts, Docs
+* Google Tasks[WIP]
 * ~~ClickFunnels~~ → currently in beta
 * ~~Gravity Forms~~ → webhooks cannot be created by API
 * ~~YouTube~~ → work in progress
