@@ -1,6 +1,6 @@
 # Integrations that exist in Zapier but not n8n
 ## There are probably the most useful to integrate!
-* Gmail
+* ~~Gmail~~ → WIP
 * Facebook Lead Ads, Facebook Pages
 * Google Forms, Contacts, Docs
 * ~~Google Tasks~~ → work in progress
