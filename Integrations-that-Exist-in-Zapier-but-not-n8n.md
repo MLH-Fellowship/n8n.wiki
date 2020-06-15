@@ -19,4 +19,4 @@
 * LinkedIn
 * Kajabi
 * Any.do
-* Zoom
+* ~~Zoom~~ → work in progress
