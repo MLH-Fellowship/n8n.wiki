@@ -7,7 +7,7 @@
 * ~~ClickFunnels~~ → currently in beta
 * ~~Gravity Forms~~ → webhooks cannot be created by API
 * ~~YouTube~~ → work in progress
-* Instagram
+* ~~Instagram~~ → work in progress
 * Pinterest
 * Microsoft Outlook, Office 365
 * ~~Infusionsoft by Keap~~ → already exists
