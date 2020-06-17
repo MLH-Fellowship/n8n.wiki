@@ -1,4 +1,5 @@
 ### Nodes
+- Use `localhost:8080` for development/testing.
 - Follow the `resource` and `operation` structure for REST APIs.
 - In the description, uppercase only the initial of the first word. Example: `Pause Your Music` → `Pause your music`
 - If the operation returns more than one item, the UI should have two extra fields: `Limit` and `returnAll`.
