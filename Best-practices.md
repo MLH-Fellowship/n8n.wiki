@@ -1,6 +1,3 @@
-### Git
-- Open a PR to our fork master. We do internal review, then ask Ricardo to review, then once approved we squash all commits into a single one and open a PR to the official repo.
-
 ### Nodes
 - Use `localhost:8080` for development/testing.
 - Follow the `resource` and `operation` structure for REST APIs.
