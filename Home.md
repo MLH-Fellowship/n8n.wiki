@@ -19,6 +19,8 @@ If you learn something useful, please add it so everyone can benefit!
 - [June 12, 2020](https://github.com/n8n-io/n8n/pull/660)
 - [June 12, 2020](https://github.com/n8n-io/n8n/pull/661)
 - [June 17, 2020](https://github.com/n8n-io/n8n/pull/680)
+- [June 18, 2020](https://github.com/n8n-io/n8n-docs/pull/2)
+- [June 18, 2020](https://github.com/n8n-io/n8n-docs/pull/4)
 <br><br>
 
 :cherries: **Quick links**:
