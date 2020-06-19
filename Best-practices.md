@@ -70,6 +70,8 @@ if (Array.isArray(responseData)) {
 }
 ```
 
+- If a field is not necessary for making an API call, add the field under `additionalFields`.
+
 - If the operation returns a large amount of data, add in `additionalFields` a switch called 'Include <large data items>' set to false by default. If set to false, the large data items are deleted before returning the data.
 
 ### Node Formatting & Linting
