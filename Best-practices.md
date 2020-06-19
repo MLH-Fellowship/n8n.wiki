@@ -71,12 +71,12 @@ if (Array.isArray(responseData)) {
 ```
 
 - If the operation returns a large amount of data, add in `additionalFields` a switch called 'Include <large data items>' set to false by default. If set to false, the large data items are deleted before returning the data.
-- Try to make node logos big, i.e. reduce whitespace.
 
 ### Node Formatting & Linting
 
 - Format your code based on `.editorconfig`. In VSCode you can use the [EditorConfig extension](https://marketplace.visualstudio.com/items?itemName=EditorConfig.EditorConfig), which enforces _some_ (not all) of the rules. For example, it enforces indent style and final newline insertion, but it does _not_ enforce conversion of double quotes into single quotes.
 - Lint your code by running `npm run tslint` in `packages/nodes-base/`.
+- Try to make node logos big, i.e. reduce whitespace.
 
 ## Committing
 
