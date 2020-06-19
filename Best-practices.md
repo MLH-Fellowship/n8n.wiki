@@ -17,6 +17,9 @@ A Node is a class that implements the interface `INodeType`. Most often, the cla
 | `subtitle`    | `'={{$parameter["operation"] + ": " + $parameter["resource"]}}'` (REST API)                                         |
 | `properties`  | See below.                                                                                                          |
 
+<img src="https://cdn.discordapp.com/attachments/719550806780674050/720725728857161774/unknown.png" width=40%>
+<img src="https://cdn.discordapp.com/attachments/719550806780674050/720726383294152774/preview.png" width=40%>
+
 ### Node properties
 
 Node properties can be used for resources, operations and fields of those resources based on the operation.
