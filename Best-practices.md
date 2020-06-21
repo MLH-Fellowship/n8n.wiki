@@ -119,7 +119,11 @@ Add some changes
 Add even more changes 
 ```
 
-Comment out the messages of the squashed commits by adding `#`. Then decide on the message of the single commit. If you are creating a new node, the commit message should be: `:sparkles: [service name] node`, as in `:sparkles: Hacker News node`. Check the [N8N commit message emoji list](https://gist.github.com/parmentf/035de27d6ed1dce0b36a). If you make a mistake in the message, you can edit it with `git commit --amend -m "New commit message"`.
+Comment out the messages of the squashed commits by adding `#`.
+
+Then decide on the message of the single commit. If you are creating a new node, the commit message should be: `:sparkles: [service name] node`, as in `:sparkles: Hacker News node`. Check the [N8N commit message emoji list](https://gist.github.com/parmentf/035de27d6ed1dce0b36a). 
+
+If you need to edit the commit message again: `git commit --amend -m "New commit message"`
 
 4. Save and close the editor. Git will have created a single commit containing _all_ your changes. Check your work: `git log` should show a _single_ commit authored by you, with the latest code you committed.
 
