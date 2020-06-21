@@ -82,7 +82,11 @@ if (Array.isArray(responseData)) {
 
 ## Committing
 
-Before pushing the changes for review by the N8N team, remember to squash your commits into a single one with the command `git rebase -i HEAD~n`. (Here `n` is the number of commits in your feature branch, i.e. from your oldest to your own newest.) This will open your code editor, displaying those commits is oldest-to-newest order, like this:
+Before submitting your work for review by N8N, please squash your commits into a single one.
+
+1. `git rebase -i HEAD~n`
+
+Here `n` is the number of commits in your feature branch, i.e. from your oldest to your own newest. This command will open your code editor, displaying those commits is oldest-to-newest order, like this:
 
 ```
 pick f392171 My first commit
@@ -90,7 +94,7 @@ pick ba9dd9a Add some changes
 pick df71a27 Add even more changes
 ```
 
-Change it by picking your first commit and squashing the rest:
+2. Picking your first commit and squash the rest:
 
 ```
 pick f392171 My first commit
@@ -98,7 +102,7 @@ squash ba9dd9a Add some changes
 squash df71a27 Add even more changes
 ```
 
-Save and close the editor tab. Git will reopen the editor for you to edit the message:
+3. Save and close the editor tab. Git will reopen the editor for you to edit the message:
 
 ```
 # This is a combination of 3 commits.
@@ -115,11 +119,11 @@ Add some changes
 Add even more changes 
 ```
 
-Comment out the messages of the squashed commits and decide on the message of the single commit. If you are creating a new node, the commit message should be: `:sparkles: [service name] node`, as in `:sparkles: Hacker News node`. Check the [N8N commit message emoji list](https://gist.github.com/parmentf/035de27d6ed1dce0b36a).
+Comment out the messages of the squashed commits by adding `#`. Then decide on the message of the single commit. If you are creating a new node, the commit message should be: `:sparkles: [service name] node`, as in `:sparkles: Hacker News node`. Check the [N8N commit message emoji list](https://gist.github.com/parmentf/035de27d6ed1dce0b36a). If you make a mistake in the message, you can edit it with `git commit --amend -m "New commit message"`.
 
-Save and close the editor. Git will create a single commit containing _all_ your changes. Check your work: `git log` should show a _single_ commit authored by you.
+4. Save and close the editor. Git will have created a single commit containing _all_ your changes. Check your work: `git log` should show a _single_ commit authored by you, with the latest code you committed.
 
-Finally, push your single commit to our fork: `git push origin my-new-integration --force`. If you already opened a pull request in the N8N repo, the commit will be reflected there as well.
+5. Finally, push your single commit to our fork: `git push origin my-new-integration --force`. If you already opened a pull request in the N8N repo, the commit will be reflected there as well.
 
 ## Docs
 
