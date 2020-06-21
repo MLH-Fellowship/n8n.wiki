@@ -44,8 +44,12 @@ Node properties can be used for resources, operations and fields of those resour
 ```
 displayOptions: {
     show: {
-        resource: [ 'article' ],
-        operation: [ 'getArticle' ],
+        resource: [
+            'article' 
+        ],
+        operation: [
+            'get' 
+        ],
     },
 },
 ```
@@ -77,6 +81,7 @@ if (Array.isArray(responseData)) {
 ### Node Formatting & Linting
 
 - Format your code based on `.editorconfig`. In VSCode you can use the [EditorConfig extension](https://marketplace.visualstudio.com/items?itemName=EditorConfig.EditorConfig), which enforces _some_ (not all) of the rules. For example, it enforces indent style and final newline insertion, but it does _not_ enforce conversion of double quotes into single quotes.
+- Mimic the staggered-lines style you see in the codebase.
 - Lint your code by running `npm run tslint` in `packages/nodes-base/`.
 - Try to make node logos big, i.e. reduce whitespace.
 
