@@ -82,9 +82,27 @@ if (Array.isArray(responseData)) {
 
 ## Committing
 
-If you are creating a new node, the commit message should be: `:sparkles: [service name] node`, as in `:sparkles: Hacker News node`. The N8N emoji list for commit messages is [here](https://gist.github.com/parmentf/035de27d6ed1dce0b36a).
+Always squash all your commits into a single one with the command. `git rebase -i HEAD~n`. The variable `n` is the number of commits in the feature branch, i.e. from your own newest commit to your own oldest commit. This command will open your git-associated editor, which will show you those commits is oldest-to-newest order.
 
-Always squash all your commits into a single one with `git rebase -i HEAD~n` with `n` being the number of commits from your current to your first in the branch. Then `git push --force`.
+```
+pick f392171 My first commit
+pick ba9dd9a Add some changes
+pick df71a27 Add even more changes
+```
+
+Change it to this:
+
+```
+pick f392171 My first commit
+squash ba9dd9a Add some changes
+squash df71a27 Add even more changes
+```
+
+This will create a single commit (containing _all_ your changes) with the message ABC.
+
+Finally, push your single commit to our fork: `git push origin my-new-integration --force`. If you already opened a pull request in the N8N repo, the commit will be reflected there as well.
+
+If you are creating a new node, the commit message should be: `:sparkles: [service name] node`, as in `:sparkles: Hacker News node`. The N8N emoji list for commit messages is [here](https://gist.github.com/parmentf/035de27d6ed1dce0b36a).
 
 ## Docs
 
