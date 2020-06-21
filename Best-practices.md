@@ -133,7 +133,7 @@ If you need to edit the commit message again: `git commit --amend -m "New commit
 
 Save and close the editor. Git will have created a single commit containing _all_ your changes. Check your work: `git log` should show a _single_ commit authored by you, with the latest code you committed.
 
-### Push
+### 5. Push
 
 Push your single commit to our fork: `git push origin my-new-integration --force`. If you already opened a pull request in the N8N repo, the commit will be reflected there as well.
 
