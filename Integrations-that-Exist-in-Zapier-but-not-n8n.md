@@ -15,7 +15,7 @@
 * Squarespace
 * ~~Evernote~~ → Ricardo is finishing auth
 * Wufoo
-* Quickbooks Online
+* ~~Quickbooks Online~~ → work in progress
 * ConvertKit
 * LinkedIn
 * Kajabi
