@@ -39,24 +39,9 @@ Node properties can be used for resources, operations and fields of those resour
 #### `type`
 <img src="https://cdn.discordapp.com/attachments/719550806780674050/720726467570565211/preview.png" width=75%>
 
-#### `displayOptions`
-
-```
-displayOptions: {
-    show: {
-        resource: [
-            'article' 
-        ],
-        operation: [
-            'get' 
-        ],
-    },
-},
-```
-
 ### Node logic
 
-- If the node consumes data from a REST API, structure the node using resources and operations. The operations should be named `Get`, `Get All`, `Create`, `Delete`, `Query`. Not `Get [resource name]` but simply `Get`.
+- If the node consumes data from a REST API, structure the node using resources and operations. The operation should be named `Get`, `Get All`, `Create`, `Delete`, etc. The operation should not be named `Get [resource name]`, but simply `Get`.
 
 - If the operation returns more than one item, the UI should have two extra fields: `Return All` and `Limit`.
 
@@ -74,15 +59,44 @@ if (Array.isArray(responseData)) {
 }
 ```
 
-- If a field is not necessary for making an API call, add the field under `additionalFields`.
+- If a field is not required for making an API call, add the field under `additionalFields`.
 
-- If the operation returns a large amount of data, add in `additionalFields` a switch called 'Include <large data items>' set to false by default. If set to false, the large data items are deleted before returning the data.
+- If the operation returns a large amount of data, add in `additionalFields` a switch called 'Include [data items]' and set it to false by default. When it is set to false, the large data items must be deleted before returning the data.
 
 ### Node Formatting & Linting
 
-- Format your code based on `.editorconfig`. In VSCode you can use the [EditorConfig extension](https://marketplace.visualstudio.com/items?itemName=EditorConfig.EditorConfig), which enforces _some_ (not all) of the rules. For example, it enforces indent style and final newline insertion, but it does _not_ enforce conversion of double quotes into single quotes.
-- Mimic the staggered-lines style you see in the codebase.
-- Lint your code by running `npm run tslint` in `packages/nodes-base/`.
+- Format your code based on the [editorconfig guidelines](https://github.com/n8n-io/n8n/blob/master/.editorconfig) In VSCode you can use the [EditorConfig extension](https://marketplace.visualstudio.com/items?itemName=EditorConfig.EditorConfig), which enforces _some_ (not all) of the rules. (For example, it enforces indent style and final newline insertion, but it does _not_ enforce conversion of double quotes into single quotes. We might need a Prettier config to enforce the ones missing.)
+```
+root = true
+
+[*]
+charset = utf-8
+indent_style = tab
+end_of_line = lf
+insert_final_newline = true
+trim_trailing_whitespace = true
+
+[package.json]
+indent_style = space
+indent_size = 2
+
+[*.ts]
+quote_type = single
+```
+- Mimic the staggered-lines style you see in the codebase. Mind the trailing comma.
+```
+displayOptions: {
+	show: {
+		resource: [
+			'asteroidNeoLookup',
+		],
+		operation: [
+			'get',
+		],
+	},
+},
+```
+- Lint your code by running `npm run tslint` in `packages/nodes-base/`. See the [linting rules](https://github.com/n8n-io/n8n/blob/master/packages/nodes-base/tslint.json).
 - Try to make node logos big, i.e. reduce whitespace.
 
 ## Committing
@@ -144,5 +158,7 @@ Push your single commit to our fork: `git push origin my-new-integration --force
 
 ## Docs
 
+- Use the [Twilio docs](https://github.com/MLH-Fellowship/n8n-docs/tree/master/docs/nodes/nodes-library/nodes/Twilio) as the template.
 - For the link to the workflow, ensure that `workflow` is the only linked text.
 - Keep GIFs at the end.
+- In the instructions for the example workflow, do not include steps that are optional.
