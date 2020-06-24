@@ -1,3 +1,14 @@
+### Table of Contents:
+- [Nodes](#nodes)
+  - [Node description](#node-description)
+  - [Node properties](#node-properties)
+  - [Node logic](#node-logic)
+  - [Node formatting](#node-formatting)
+- [Committing](#committing)
+- [Docs](#docs)
+
+---
+
 ## Nodes
 
 ### Node description
@@ -63,7 +74,7 @@ if (Array.isArray(responseData)) {
 
 - If the operation returns a large amount of data, add in `additionalFields` a switch called 'Include [data items]' and set it to false by default. When it is set to false, the large data items must be deleted before returning the data.
 
-### Node Formatting & Linting
+### Node Formatting
 
 - Format your code based on the [editorconfig guidelines](https://github.com/n8n-io/n8n/blob/master/.editorconfig). In VSCode you can use the [EditorConfig extension](https://marketplace.visualstudio.com/items?itemName=EditorConfig.EditorConfig), which enforces _some_ (not all) of the rules. (For example, it enforces indent style and final newline insertion, but it does _not_ enforce conversion of double quotes into single quotes. We might need a Prettier config to enforce the ones missing.)
 ```
