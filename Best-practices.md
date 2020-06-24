@@ -89,7 +89,7 @@ if (Array.isArray(responseData)) {
 
 Before submitting your work for review by N8N, please squash your commits into a single one.
 
-### 1. Start the rebase
+### 1. Start
 
 Use `git rebase -i HEAD~n`. Here `n` is the number of commits in your feature branch, i.e. from your oldest to your own newest. This command will open your code editor, displaying those commits is oldest-to-newest order, like this:
 
@@ -109,7 +109,7 @@ squash ba9dd9a Add some changes
 squash df71a27 Add even more changes
 ```
 
-### 3. Edit the commit message
+### 3. Edit
 
 Save and close the editor tab. Git will reopen the editor for you to edit the commit message:
 
