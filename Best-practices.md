@@ -65,7 +65,7 @@ if (Array.isArray(responseData)) {
 
 ### Node Formatting & Linting
 
-- Format your code based on the [editorconfig guidelines](https://github.com/n8n-io/n8n/blob/master/.editorconfig) In VSCode you can use the [EditorConfig extension](https://marketplace.visualstudio.com/items?itemName=EditorConfig.EditorConfig), which enforces _some_ (not all) of the rules. (For example, it enforces indent style and final newline insertion, but it does _not_ enforce conversion of double quotes into single quotes. We might need a Prettier config to enforce the ones missing.)
+- Format your code based on the [editorconfig guidelines](https://github.com/n8n-io/n8n/blob/master/.editorconfig). In VSCode you can use the [EditorConfig extension](https://marketplace.visualstudio.com/items?itemName=EditorConfig.EditorConfig), which enforces _some_ (not all) of the rules. (For example, it enforces indent style and final newline insertion, but it does _not_ enforce conversion of double quotes into single quotes. We might need a Prettier config to enforce the ones missing.)
 ```
 root = true
 
