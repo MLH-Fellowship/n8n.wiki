@@ -95,7 +95,7 @@ indent_size = 2
 quote_type = single
 ```
 - Mimic the staggered-lines style you see in the codebase. Mind the trailing comma.
-```
+```js
 displayOptions: {
 	show: {
 		resource: [
@@ -106,6 +106,15 @@ displayOptions: {
 		],
 	},
 },
+```
+- Use the property-value shorthand.
+```js
+const options: OptionsWithUri = {
+    method, // not `method: method`
+    qs, // not `qs: qs`
+    uri: `http://hn.algolia.com/api/v1/${endpoint}`,
+    json: true,
+};
 ```
 - Lint your code by running `npm run tslint` in `packages/nodes-base/`. See the [linting rules](https://github.com/n8n-io/n8n/blob/master/packages/nodes-base/tslint.json).
 - Try to make node logos big, i.e. reduce whitespace.
