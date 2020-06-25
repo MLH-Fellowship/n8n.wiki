@@ -46,9 +46,9 @@ Node properties can be used for resources, operations and fields of those resour
 | `displayOptions` | Object containing logic for when to show the property. See below.                         |
 
 (*) In each option, `description` is a normal sentence, with only the first letter in uppercase. Remember to fill in each `description` in each of the node's properties.
-(*) Each resource `display name` and `name` should be singular.
-(*) The `name` property should be the `displayName`, but in camelCase.
-(*) Operations and Resources should be ordered alphabetically.
+- Each resource `display name` and `name` should be singular.
+- The `name` property should be the `displayName` but in camelCase.
+- Operations and Resources should be ordered alphabetically.
 
 #### `type`
 <img src="https://cdn.discordapp.com/attachments/719550806780674050/720726467570565211/preview.png" width=75%>
