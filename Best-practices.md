@@ -13,7 +13,7 @@
 
 ### Node description
 
-A Node is a class that implements the interface `INodeType`. Most often, the class has field called `description` and a method called `execute()` (for an execution node) or `trigger()` (for a trigger node). The class field is of type `INodeTypeDescription`, basically an object containing the following properties:
+A Node is a class that implements the interface `INodeType`. Most often, the class has a field called `description` and a method called `execute()` (for an execution node) or `trigger()` (for a trigger node). The class field is of type `INodeTypeDescription`, basically an object containing the following properties:
 
 | Property      | Notes                                                                                                               |
 | ------------- | ------------------------------------------------------------------------------------------------------------------- |
