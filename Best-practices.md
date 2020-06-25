@@ -40,12 +40,15 @@ Node properties can be used for resources, operations and fields of those resour
 | `displayName`    | User-facing name of the property, with each initial in uppercase.                         |
 | `name`           | Internal reference of the property, in camelCase.                                         |
 | `type`           | `string`, `number`, `boolean`, `collection`, `fixedCollection`, `options`, `multiOptions` |
-| `options`        | Array of options (*) for type `collection`, `fixedCollection`, `options`, `multiOptions`     |
+| `options`        | Array of options (*) for type `collection`, `fixedCollection`, `options`, `multiOptions`  |
 | `default`        | Default value of the property.                                                            |
 | `placeholder`    | Text to display before a value is entered in a field.                                     |
 | `displayOptions` | Object containing logic for when to show the property. See below.                         |
 
 (*) In each option, `description` is a normal sentence, with only the first letter in uppercase. Remember to fill in each `description` in each of the node's properties.
+(*) Each resource `display name` and `name` should be singular.
+(*) The `name` property should be the `displayName`, but in camelCase.
+(*) Operations and Resources should be ordered alphabetically.
 
 #### `type`
 <img src="https://cdn.discordapp.com/attachments/719550806780674050/720726467570565211/preview.png" width=75%>
@@ -54,7 +57,9 @@ Node properties can be used for resources, operations and fields of those resour
 
 - If the node consumes data from a REST API, structure the node using resources and operations. The operation should be named `Get`, `Get All`, `Create`, `Delete`, etc. The operation should not be named `Get [resource name]`, but simply `Get`.
 
-- If the operation returns more than one item, the UI should have two extra fields: `Return All` and `Limit`.
+- If the operation returns more than one item, the UI should have two extra fields: `Return All` and `Limit`. `Return All` should always be placed above `Limit`, and `Limit` should disappear when `returnAll` is turned on.
+
+- Do not use variables to set endpoints. It makes the code less readable.
 
 <p align='center'>
 <img src='https://i.ibb.co/9qw5cbw/84712350-52c5a200-af36-11ea-9784-9a85a07be6f8.png' width='40%' />
@@ -70,12 +75,15 @@ if (Array.isArray(responseData)) {
 }
 ```
 
+- If the result is empty from a `POST, PATCH, UPDATE, PUT` request, return `[{ success: true }]`. If it is empty from a `GET` request, return `[{}]`.
+
 - If a field is not required for making an API call, add the field under `additionalFields`.
 
 - If the operation returns a large amount of data, add in `additionalFields` a switch called 'Include [data items]' and set it to false by default. When it is set to false, the large data items must be deleted before returning the data.
 
 ### Node Formatting
 
+- It is best to separate the operation/field descriptions from the node file to reduce file size. [This Google Calendar node](https://github.com/n8n-io/n8n/blob/master/packages/nodes-base/nodes/Google/Calendar/GoogleCalendar.node.ts) is a good reference for file structure.
 - Format your code based on the [editorconfig guidelines](https://github.com/n8n-io/n8n/blob/master/.editorconfig). In VSCode you can use the [EditorConfig extension](https://marketplace.visualstudio.com/items?itemName=EditorConfig.EditorConfig), which enforces _some_ (not all) of the rules. (For example, it enforces indent style and final newline insertion, but it does _not_ enforce conversion of double quotes into single quotes. We might need a Prettier config to enforce the ones missing.)
 ```
 root = true
@@ -167,6 +175,8 @@ Comment out the messages of the squashed commits by adding `#` to the messages o
 Then decide on the message of the single commit. If you are creating a new node, the commit message should be: `:sparkles: [service name] node`, as in `:sparkles: Hacker News node`. Check the [N8N commit message emoji list](https://gist.github.com/parmentf/035de27d6ed1dce0b36a). 
 
 If you need to edit the commit message again: `git commit --amend -m "New commit message"`
+
+If anyone else has committed but their commits are lost through squashing, [add them as a co-author](https://github.blog/2018-01-29-commit-together-with-co-authors/). 
 
 ### 4. Check
 
