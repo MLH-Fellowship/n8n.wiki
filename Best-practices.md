@@ -79,7 +79,10 @@ if (Array.isArray(responseData)) {
 
 - If a field is not required for making an API call, add the field under `additionalFields`.
 
+- Don't add the read-only fields as parameters from the API call to the node fields. For instance, [Zoom API](https://developers.google.com/tasks/v1/reference/tasks#resource) don't add the parent parameter.
+
 - If the operation returns a large amount of data, add in `additionalFields` a switch called 'Include [data items]' and set it to false by default. When it is set to false, the large data items must be deleted before returning the data.
+
 
 ### Node Formatting
 
@@ -126,6 +129,8 @@ const options: OptionsWithUri = {
 ```
 - Lint your code by running `npm run tslint` in `packages/nodes-base/`. See the [linting rules](https://github.com/n8n-io/n8n/blob/master/packages/nodes-base/tslint.json).
 - Try to make node logos big, i.e. reduce whitespace.
+- Make sure all resources and property names are camel-cased.
+
 
 ## Committing
 
