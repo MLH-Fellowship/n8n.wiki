@@ -11,3 +11,13 @@
 * It should be able to be defined globally via env-variable but overwritable via settings on a per worfklow basis. 
 * There should be a "fixed" max value (which can also be set via env-variable that can not be overwritten, 
 * If the fixed one is set to 5 minutes it can only be set in workflow settings to for example 3 minutes but not to 6 minutes).
+
+# Auto-formatting
+
+* Set up a formatter to take care of formatting details for us.
+  - Prettier is 99% there but multiline arrays are forcibly collapsed, so that needs to be fixed.
+  - Explore ESLint. (n8n uses the deprecated TSLint) ESLint is a linter, not a formatter, but maybe it can be set up to autoformat in VSCode.
+
+# Generic error handling
+
+* Get Ralph's proposal for generic error handling approved by n8n team.
