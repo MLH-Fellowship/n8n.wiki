@@ -27,7 +27,7 @@ If you learn something useful, please add it so everyone can benefit!
 | June 24, 2020 | Docs | [Slack docs](https://github.com/n8n-io/n8n-docs/pull/8) |
 | June 25, 2020 | Node | [Spotify node](https://github.com/n8n-io/n8n/pull/684) |                                                                                                   
 
-<br><br>
+<br>
 
 :cherries: **Quick links**:
 - [Project board](https://github.com/MLH-Fellowship/0.2.x-meta/projects/4)
