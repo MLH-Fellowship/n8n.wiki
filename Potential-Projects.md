@@ -14,10 +14,8 @@
 
 # Auto-formatting
 
-* Set up a formatter to take care of formatting details for us.
-  - Prettier is 99% there but multiline arrays are forcibly collapsed, so that needs to be fixed.
-  - Explore ESLint. (n8n uses the deprecated TSLint) ESLint is a linter, not a formatter, but maybe it can be set up to autoformat in VSCode.
+* Set up a formatter to take care of formatting details for us. Prettier is 99% there but multiline arrays are forcibly collapsed, so that needs to be fixed. Explore ESLint. (n8n uses the deprecated TSLint) ESLint is a linter, not a formatter, but maybe it can be set up to autoformat in VSCode. See [issue](https://github.com/MLH-Fellowship/n8n/issues/37).
 
 # Generic error handling
 
-* Get Ralph's proposal for generic error handling approved by n8n team.
+* Get Ralph's proposal for generic error handling approved by n8n team. See [issue](https://github.com/MLH-Fellowship/n8n/issues/6).
