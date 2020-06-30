@@ -26,6 +26,7 @@ If you learn something useful, please add it so everyone can benefit!
 | June 18, 2020 | Docs | [Mailchimp docs](https://github.com/n8n-io/n8n-docs/pull/3) |
 | June 24, 2020 | Docs | [Slack docs](https://github.com/n8n-io/n8n-docs/pull/8) |
 | June 25, 2020 | Node | [Spotify node](https://github.com/n8n-io/n8n/pull/684) |                                                                                                   
+| June 30, 2020 | Fix | [Fix spelling in CLI tool](https://github.com/n8n-io/n8n/pull/711) |                                                                                                   
 
 <br>
 
