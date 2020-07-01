@@ -16,8 +16,9 @@
 * ~~Evernote~~ → Ricardo is finishing auth
 * Wufoo
 * ~~Quickbooks Online~~ → work in progress
-* ConvertKit
+* ~~ConvertKit~~ → work in progress
 * LinkedIn
+* ~~Customer.io~~ -> work in progress
 * Kajabi
 * Any.do
 * ~~Zoom~~ → work in progress
