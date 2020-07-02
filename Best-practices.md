@@ -197,3 +197,13 @@ Push your single commit to our fork: `git push origin my-new-integration --force
 - For the link to the workflow, ensure that `workflow` is the only linked text.
 - Keep GIFs at the end.
 - In the instructions for the example workflow, do not include steps that are optional.
+- Use an empty link for the relevant node:
+```md
+- [Start](../../core-nodes/Start)
+- [PayPal]()
+```
+- Use single quotes for UI sections and asterisk-italics for interactive UI elements:
+```md
+In the section 'REST API apps', click on *Create app*.
+```
+- Add a final newline to every file.
