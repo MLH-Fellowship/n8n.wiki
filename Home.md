@@ -30,6 +30,7 @@ If you learn something useful, please add it so everyone can benefit!
 | July 02, 2020 | Docs | [Dropbox docs](https://github.com/n8n-io/n8n-docs/pull/13) |
 | July 02, 2020 | Docs | [Google Calendar docs](https://github.com/n8n-io/n8n-docs/pull/10) |
 | July 02, 2020 | Docs | [Google Tasks docs](https://github.com/n8n-io/n8n-docs/pull/9) |
+| July 02, 2020 | Docs | [PayPal docs](https://github.com/n8n-io/n8n-docs/pull/12) |
 
 <br>
 
