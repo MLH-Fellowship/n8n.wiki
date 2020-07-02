@@ -28,6 +28,7 @@ If you learn something useful, please add it so everyone can benefit!
 | June 25, 2020 | Node | [Spotify node](https://github.com/n8n-io/n8n/pull/684) |                                                                                                   
 | June 30, 2020 | Fix | [Fix spelling in CLI tool](https://github.com/n8n-io/n8n/pull/711) |                                                                                           
 | July 02, 2020 | Docs | [Dropbox docs](https://github.com/n8n-io/n8n-docs/pull/13) |
+| July 02, 2020 | Docs | [Google Calendar docs](https://github.com/n8n-io/n8n-docs/pull/10) |
 
 <br>
 
