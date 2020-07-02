@@ -156,6 +156,8 @@ squash ba9dd9a Add some changes
 squash df71a27 Add even more changes
 ```
 
+Instead of `squash` you can use `s` for short.
+
 ### 3. Edit
 
 Save and close the editor tab. Git will reopen the editor for you to edit the commit message:
