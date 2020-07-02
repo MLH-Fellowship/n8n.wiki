@@ -49,6 +49,7 @@ Node properties can be used for resources, operations and fields of those resour
 - Each resource `display name` and `name` should be singular.
 - The `name` property should be the `displayName` but in camelCase.
 - Operations and Resources should be ordered alphabetically.
+- The `value` in `options` can be in camelCase or snake_case.
 
 #### `type`
 <img src="https://cdn.discordapp.com/attachments/719550806780674050/720726467570565211/preview.png" width=75%>
