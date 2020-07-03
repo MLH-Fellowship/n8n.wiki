@@ -1,5 +1,6 @@
 # Integrations that exist in Zapier but not n8n
 ## There are probably the most useful to integrate!
+* ~~Google Ads~~ → WIP
 * ~~NASA~~ → WIP
 * ~~Gmail~~ → WIP
 * Facebook Lead Ads, Facebook Pages
