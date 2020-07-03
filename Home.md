@@ -34,6 +34,14 @@ If you learn something useful, please add it so everyone can benefit!
 
 <br>
 
+:open_file_folder: **Nodes pending official review**:
+- [Gmail node](https://github.com/n8n-io/n8n/pull/720)
+- [Hacker News node](https://github.com/n8n-io/n8n/pull/670)
+- [Zoom node](https://github.com/n8n-io/n8n/pull/701)
+- [NASA node](https://github.com/MLH-Fellowship/n8n/pull/36)
+- [Instagram Basic Display node](https://github.com/MLH-Fellowship/n8n/pull/40)
+<br><br>
+
 :cherries: **Quick links**:
 - [Project board](https://github.com/MLH-Fellowship/0.2.x-meta/projects/4)
 - [Forked main repo](https://github.com/MLH-Fellowship/n8n/)
