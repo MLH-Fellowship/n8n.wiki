@@ -31,13 +31,13 @@ If you learn something useful, please add it so everyone can benefit!
 | July 02, 2020 | Docs | [Google Calendar docs](https://github.com/n8n-io/n8n-docs/pull/10) |
 | July 02, 2020 | Docs | [Google Tasks docs](https://github.com/n8n-io/n8n-docs/pull/9) |
 | July 02, 2020 | Docs | [PayPal docs](https://github.com/n8n-io/n8n-docs/pull/12) |
+| July 06, 2020 | Node | [Zoom docs](https://github.com/n8n-io/n8n/pull/701) |
 
 <br>
 
 :open_file_folder: **Nodes pending official review**:
 - [Gmail node](https://github.com/n8n-io/n8n/pull/720)
 - [Hacker News node](https://github.com/n8n-io/n8n/pull/670)
-- [Zoom node](https://github.com/n8n-io/n8n/pull/701)
 - [NASA node](https://github.com/MLH-Fellowship/n8n/pull/36)
 - [Instagram Basic Display node](https://github.com/MLH-Fellowship/n8n/pull/40)
 <br><br>
