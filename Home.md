@@ -31,7 +31,7 @@ If you learn something useful, please add it so everyone can benefit!
 | July 02, 2020 | Docs | [Google Calendar docs](https://github.com/n8n-io/n8n-docs/pull/10) |
 | July 02, 2020 | Docs | [Google Tasks docs](https://github.com/n8n-io/n8n-docs/pull/9) |
 | July 02, 2020 | Docs | [PayPal docs](https://github.com/n8n-io/n8n-docs/pull/12) |
-| July 05, 2020 | Node | [Google Tasks Node title fix](https://github.com/n8n-io/n8n/pull/718) |
+| July 05, 2020 | Fix | [Google Tasks Node title fix](https://github.com/n8n-io/n8n/pull/718) |
 | July 06, 2020 | Node | [Zoom Node](https://github.com/n8n-io/n8n/pull/701) |
 | July 07, 2020 | Docs | [Spotify docs](https://github.com/n8n-io/n8n-docs/pull/15) |
 
