@@ -33,10 +33,12 @@ If you learn something useful, please add it so everyone can benefit!
 | July 02, 2020 | Docs | [PayPal docs](https://github.com/n8n-io/n8n-docs/pull/12) |
 | July 05, 2020 | Node | [Google Tasks Node title fix](https://github.com/n8n-io/n8n/pull/718) |
 | July 06, 2020 | Node | [Zoom Node](https://github.com/n8n-io/n8n/pull/701) |
+| July 07, 2020 | Docs | [Spotify docs](https://github.com/n8n-io/n8n-docs/pull/15) |
 
 <br>
 
 :open_file_folder: **Nodes pending official review**:
+- [ConvertKit nodes](https://github.com/n8n-io/n8n/pull/731)
 - [Gmail node](https://github.com/n8n-io/n8n/pull/720)
 - [Hacker News node](https://github.com/n8n-io/n8n/pull/670)
 - [NASA node](https://github.com/MLH-Fellowship/n8n/pull/36)
