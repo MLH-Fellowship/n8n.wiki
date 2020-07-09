@@ -19,7 +19,7 @@ If you learn something useful, please add it so everyone can benefit!
 | ------------- | ------- | ------- |
 | June 09, 2020 | Fix | [Fix GitHub Trigger node](https://github.com/n8n-io/n8n/pull/643) |
 | June 12, 2020 | Node | [Messagebird node](https://github.com/n8n-io/n8n/pull/660) |
-| June 12, 2020 | Fix | [Fix PNG file copy creation](https://github.com/n8n-io/n8n/pull/661) |
+| June 12, 2020 | Fix | [Fix PNG copy in CLI tool](https://github.com/n8n-io/n8n/pull/661) |
 | June 17, 2020 | Node | [Google Tasks node](https://github.com/n8n-io/n8n/pull/680) |
 | June 18, 2020 | Docs | [Discord docs](https://github.com/n8n-io/n8n-docs/pull/2) |
 | June 18, 2020 | Docs | [Twilio docs](https://github.com/n8n-io/n8n-docs/pull/4) |
