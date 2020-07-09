@@ -17,9 +17,9 @@ If you learn something useful, please add it so everyone can benefit!
 :octocat: **PRs merged**:
 | Date | Type | Title |
 | ------------- | ------- | ------- |
-| June 09, 2020 | Fix | [Change GitHub Trigger Node from app to oAuth Token](https://github.com/n8n-io/n8n/pull/643) |
+| June 09, 2020 | Fix | [Fix GitHub Trigger node](https://github.com/n8n-io/n8n/pull/643) |
 | June 12, 2020 | Node | [Messagebird node](https://github.com/n8n-io/n8n/pull/660) |
-| June 12, 2020 | Fix | [Fix PNG file copy for CLI build --watch command](https://github.com/n8n-io/n8n/pull/661) |
+| June 12, 2020 | Fix | [Fix PNG file](https://github.com/n8n-io/n8n/pull/661) |
 | June 17, 2020 | Node | [Google Tasks node](https://github.com/n8n-io/n8n/pull/680) |
 | June 18, 2020 | Docs | [Discord docs](https://github.com/n8n-io/n8n-docs/pull/2) |
 | June 18, 2020 | Docs | [Twilio docs](https://github.com/n8n-io/n8n-docs/pull/4) |
@@ -31,8 +31,8 @@ If you learn something useful, please add it so everyone can benefit!
 | July 02, 2020 | Docs | [Google Calendar docs](https://github.com/n8n-io/n8n-docs/pull/10) |
 | July 02, 2020 | Docs | [Google Tasks docs](https://github.com/n8n-io/n8n-docs/pull/9) |
 | July 02, 2020 | Docs | [PayPal docs](https://github.com/n8n-io/n8n-docs/pull/12) |
-| July 05, 2020 | Fix | [Google Tasks Node title fix](https://github.com/n8n-io/n8n/pull/718) |
-| July 06, 2020 | Node | [Zoom Node](https://github.com/n8n-io/n8n/pull/701) |
+| July 05, 2020 | Fix | [Google Tasks node title fix](https://github.com/n8n-io/n8n/pull/718) |
+| July 06, 2020 | Node | [Zoom node](https://github.com/n8n-io/n8n/pull/701) |
 | July 07, 2020 | Docs | [Spotify docs](https://github.com/n8n-io/n8n-docs/pull/15) |
 | July 09, 2020 | Fix | [Fix GitHub casing](https://github.com/n8n-io/n8n-docs/pull/28) |
 | July 09, 2020 | Docs | [Telegram docs](https://github.com/n8n-io/n8n-docs/pull/27) |
