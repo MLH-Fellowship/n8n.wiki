@@ -34,6 +34,7 @@ If you learn something useful, please add it so everyone can benefit!
 | July 05, 2020 | Fix | [Google Tasks Node title fix](https://github.com/n8n-io/n8n/pull/718) |
 | July 06, 2020 | Node | [Zoom Node](https://github.com/n8n-io/n8n/pull/701) |
 | July 07, 2020 | Docs | [Spotify docs](https://github.com/n8n-io/n8n-docs/pull/15) |
+| July 09, 2020 | Fix | [Fix GitHub casing](https://github.com/n8n-io/n8n-docs/pull/28) |
 
 <br>
 
