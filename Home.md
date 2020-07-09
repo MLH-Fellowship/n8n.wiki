@@ -45,6 +45,7 @@ If you learn something useful, please add it so everyone can benefit!
 - [Hacker News node](https://github.com/n8n-io/n8n/pull/670)
 - [NASA node](https://github.com/MLH-Fellowship/n8n/pull/36)
 - [Instagram Basic Display node](https://github.com/MLH-Fellowship/n8n/pull/40)
+- Customer.io node
 <br><br>
 
 :cherries: **Quick links**:
