@@ -37,13 +37,13 @@ If you learn something useful, please add it so everyone can benefit!
 | July 09, 2020 | Fix | [Fix GitHub casing](https://github.com/n8n-io/n8n-docs/pull/28) |
 | July 09, 2020 | Docs | [Telegram docs](https://github.com/n8n-io/n8n-docs/pull/27) |
 | July 11, 2020 | Docs | [Google Sheets docs](https://github.com/n8n-io/n8n-docs/pull/33) |
+| July 11, 2020 | Node | [Hacker News](https://github.com/n8n-io/n8n/pull/670) |
 
 <br>
 
 :open_file_folder: **Nodes pending official review**:
 - [ConvertKit nodes](https://github.com/n8n-io/n8n/pull/731)
 - [Gmail node](https://github.com/n8n-io/n8n/pull/720)
-- [Hacker News node](https://github.com/n8n-io/n8n/pull/670)
 - [NASA node](https://github.com/MLH-Fellowship/n8n/pull/36)
 - [Instagram Basic Display node](https://github.com/MLH-Fellowship/n8n/pull/40)
 - Customer.io node
