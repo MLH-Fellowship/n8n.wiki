@@ -37,7 +37,7 @@ If you learn something useful, please add it so everyone can benefit!
 | July 09, 2020 | Fix | [Fix GitHub casing](https://github.com/n8n-io/n8n-docs/pull/28) |
 | July 09, 2020 | Docs | [Telegram docs](https://github.com/n8n-io/n8n-docs/pull/27) |
 | July 11, 2020 | Docs | [Google Sheets docs](https://github.com/n8n-io/n8n-docs/pull/33) |
-| July 11, 2020 | Node | [Hacker News](https://github.com/n8n-io/n8n/pull/670) |
+| July 12, 2020 | Node | [Hacker News](https://github.com/n8n-io/n8n/pull/670) |
 
 <br>
 
