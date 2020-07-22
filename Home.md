@@ -40,6 +40,7 @@ If you learn something useful, please add it so everyone can benefit!
 | July 11, 2020 | Docs | [Gitlab docs](https://github.com/n8n-io/n8n-docs/pull/32) |
 | July 11, 2020 | Docs | [Google Sheets docs](https://github.com/n8n-io/n8n-docs/pull/33) |
 | July 12, 2020 | Node | [Hacker News node](https://github.com/n8n-io/n8n/pull/670) |
+| July 22, 2020 | Docs | [Additions to Contributing Guide](https://github.com/n8n-io/n8n-docs/pull/59) |
 
 <br>
 
